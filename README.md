@@ -7,7 +7,7 @@
 - **Nama:** Romeo Djefzy Romadhoni
 - **Panggilan:** Jefzy
 - **NIM:** 2024520022
-- **Kampus:** Universitas Islam Madura (UNIRA)
+- **Kampus:** Universitas Madura (UNIRA)
 - **Program Studi:** Teknik Informatika
 - **Angkatan:** 2024
 - **Lokasi:** Pamekasan, Jawa Timur
