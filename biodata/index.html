@@ -1,102 +1,843 @@
 <!doctype html>
 <html lang="id">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080d18">
-  <meta name="description" content="Portofolio pribadi Romeo Djefzy Romadhoni, mahasiswa Teknik Informatika UNIRA.">
-  <title>Jefzy — Developer Profile</title>
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
-    :root{color-scheme:dark;--bg:#080d18;--panel:#101a2b;--panel2:#0c1422;--line:#23334a;--text:#e8f0fb;--muted:#9aabc2;--neon:#70f0bd;--cyan:#63d9f5;--purple:#a78bfa}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#123044 0,transparent 35%),radial-gradient(ellipse at 90% 12%,#24204a 0,transparent 28%),var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;line-height:1.65}
-    a{color:var(--neon);text-decoration:none}a:hover{color:#fff}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
-    header{position:sticky;top:0;z-index:10;background:#080d18d9;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff12}
-    nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font:500 14px 'DM Mono',monospace;color:var(--neon)}.navlinks{display:flex;gap:20px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
-    .hero{padding:86px 0 62px;display:grid;grid-template-columns:1.5fr .8fr;align-items:center;gap:48px}.eyebrow,.mono{font-family:'DM Mono',monospace;color:var(--neon);font-size:12px;letter-spacing:.08em}
-    h1{font-size:clamp(40px,7vw,76px);line-height:1.04;letter-spacing:-.06em;margin:16px 0}h1 span{color:var(--neon)}.lead{color:var(--muted);max-width:640px;font-size:16px}
-    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;padding:11px 17px;border-radius:10px;border:1px solid var(--line);font-weight:700;font-size:13px;transition:.2s}.btn.primary{background:var(--neon);color:#07130f;border-color:var(--neon)}.btn:hover{transform:translateY(-3px);box-shadow:0 10px 30px #70f0bd22}
-    .profile-card,.card{background:linear-gradient(145deg,#142238ee,#0c1422ee);border:1px solid var(--line);border-radius:20px;box-shadow:0 20px 70px #0003}.profile-card{padding:28px;text-align:center;position:relative;overflow:hidden}.profile-card:before{content:"";position:absolute;inset:-90px auto auto -50px;width:220px;height:220px;background:#70f0bd17;filter:blur(35px);border-radius:50%}
-    .avatar{width:132px;height:132px;margin:0 auto 18px;border:3px solid var(--neon);border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#173e48,#25204a);font-size:42px;font-weight:800;color:var(--neon);box-shadow:0 0 35px #70f0bd25;position:relative}
-    .profile-card h2{font-size:20px;margin:0}.profile-card p{margin:5px 0;color:var(--muted);font-size:13px}.status{display:inline-block;margin-top:15px;padding:6px 10px;border-radius:30px;background:#70f0bd13;color:var(--neon);font:11px 'DM Mono',monospace}
-    section{padding:38px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:20px}h2.section-title{font-size:26px;letter-spacing:-.04em;margin:4px 0}.section-sub{color:var(--muted);font-size:13px;margin:0}
-    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card{padding:23px}.card h3{margin:0 0 10px;font-size:16px}.card p{color:var(--muted);font-size:14px;margin:0}.quote{font-size:20px!important;line-height:1.55;color:var(--text)!important}
-    .skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.skill{padding:15px;border:1px solid var(--line);border-radius:13px;background:#0c1422}.skill b{display:block;font-size:14px}.skill small{font:11px 'DM Mono',monospace;color:var(--neon)}
-    .project{display:flex;flex-direction:column;min-height:190px}.project .tag{font:11px 'DM Mono',monospace;color:var(--cyan);margin-bottom:12px}.project p{margin-bottom:18px}.project a{margin-top:auto;font-size:13px}
-    .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px}.edu{width:100%;border-collapse:collapse;min-width:500px}.edu th,.edu td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line);font-size:13px}.edu th{font:11px 'DM Mono',monospace;color:var(--neon);background:#101a2b}.edu td{color:var(--muted)}.edu tr:last-child td{border:0}
-    .identity{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.identity div{padding:13px 15px;border-radius:12px;background:#0c1422;border:1px solid var(--line)}.identity small{display:block;color:var(--muted);font-size:11px}.identity strong{font-size:14px;overflow-wrap:anywhere}
-    .terminal{background:#060b12;border:1px solid #26384e;border-radius:14px;padding:18px;font:12px/2 'DM Mono',monospace;color:#b8c9dc;overflow-x:auto}.terminal .green{color:var(--neon)}.terminal .dim{color:#71839a}
-    .theme-note{border-left:3px solid var(--neon);padding:12px 16px;background:#70f0bd0b;color:var(--muted);font-size:13px;border-radius:0 10px 10px 0}
-    footer{border-top:1px solid var(--line);padding:26px 0 38px;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-    .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}.reveal.visible{opacity:1;transform:none}
-    @media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:58px;gap:28px}.profile-card{max-width:420px}.navlinks{gap:10px}.navlinks a:nth-child(n+4){display:none}.grid{grid-template-columns:1fr}.skills{grid-template-columns:repeat(2,1fr)}.section-head{align-items:start;flex-direction:column}}
-    @media(max-width:420px){.wrap{width:min(100% - 26px,1120px)}.skills,.identity{grid-template-columns:1fr}.hero{padding-top:44px}h1{font-size:43px}}
-    @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
-  </style>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="#080d18" name="theme-color"/>
+  <meta content="Portofolio pribadi Romeo Djefzy Romadhoni, mahasiswa Teknik Informatika UNIRA." name="description"/>
+  <title>
+   Jefzy — Developer Profile
+  </title>
 </head>
-<body>
-<header><nav class="wrap"><a class="brand" href="#home">&lt;jefzy.dev /&gt;</a><div class="navlinks"><a href="#about">Tentang</a><a href="#skills">Skill</a><a href="#projects">Proyek</a><a href="#education">Pendidikan</a><a href="#contact">Kontak</a></div></nav></header>
-<main class="wrap">
-  <section class="hero" id="home">
+ <body>
+  <header>
+   <nav class="wrap">
+    <a class="brand" href="#home">
+     &lt;jefzy.dev /&gt;
+    </a>
+    <div class="navlinks">
+     <a href="#about">
+      Tentang
+     </a>
+     <a href="#skills">
+      Skill
+     </a>
+     <a href="#projects">
+      Proyek
+     </a>
+     <a href="#education">
+      Pendidikan
+     </a>
+     <a href="#contact">
+      Kontak
+     </a>
+    </div>
+   </nav>
+  </header>
+  <main class="wrap">
+   <section class="hero" id="home">
     <div class="reveal">
-      <div class="eyebrow">HELLO WORLD — I'M A STUDENT DEVELOPER</div>
-      <h1>Romeo Djefzy<br><span>Romadhoni.</span></h1>
-      <p class="lead">Mahasiswa Teknik Informatika di Universitas Madura (UNIRA), angkatan 2024. Sedang terus belajar membangun solusi digital yang berguna dan bermanfaat bagi orang lain.</p>
-      <div class="actions"><a class="btn primary" href="#projects">Lihat proyek ↗</a><a class="btn" href="https://github.com/mazjeff-dev" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+     <div class="eyebrow">
+      HELLO WORLD — I'M A STUDENT DEVELOPER
+     </div>
+     <h1>
+      Romeo Djefzy
+      <br/>
+      <span>
+       Romadhoni.
+      </span>
+     </h1>
+     <p class="lead">
+      Mahasiswa Teknik Informatika di Universitas Islam Madura (UNIRA), angkatan 2024. Sedang terus belajar membangun solusi digital yang berguna dan bermanfaat bagi orang lain.
+     </p>
+     <div class="actions">
+      <a class="btn primary" href="#projects">
+       Lihat proyek ↗
+      </a>
+      <a class="btn" href="https://github.com/mazjeff-dev" rel="noreferrer" target="_blank">
+       GitHub ↗
+      </a>
+     </div>
     </div>
-    <aside class="profile-card reveal"><div class="avatar" aria-label="Inisial J">J</div><h2>Jefzy</h2><p>Informatics Student · UNIRA</p><p>Pamekasan, Jawa Timur</p><span class="status">● OPEN TO LEARNING</span></aside>
-  </section>
-
-  <section id="about" class="reveal">
-    <div class="section-head"><div><div class="eyebrow">01 / ABOUT ME</div><h2 class="section-title">Motivasi Hidup</h2></div><p class="section-sub">Apa yang mendorong saya terus berkembang.</p></div>
-    <div class="card"><p class="quote">“Saya ingin menjadi seseorang yang mampu memberikan manfaat bagi orang lain melalui ilmu, kreativitas, dan teknologi.”</p><p style="margin-top:12px">Bagi saya, belajar pemrograman bukan hanya tentang menulis kode, tetapi juga memahami masalah dan membuat sesuatu yang dapat membantu kehidupan orang lain.</p></div>
-  </section>
-
-  <section id="skills" class="reveal">
-    <div class="section-head"><div><div class="eyebrow">02 / TECH STACK</div><h2 class="section-title">Kemampuan Teknologi</h2></div><p class="section-sub">Teknologi yang sedang saya gunakan dan pelajari.</p></div>
+    <aside class="profile-card reveal">
+     <div class="avatar">
+      <img alt="Ilustrasi profil Jefzy" src="images/profile.jpeg"/>
+     </div>
+     <h2>
+      Jefzy
+     </h2>
+     <p>
+      Informatics Student · UNIRA
+     </p>
+     <p>
+      Pamekasan, Jawa Timur
+     </p>
+     <span class="status">
+      ● OPEN TO LEARNING
+     </span>
+    </aside>
+   </section>
+   <section class="reveal" id="about">
+    <div class="section-head">
+     <div>
+      <div class="eyebrow">
+       01 / ABOUT ME
+      </div>
+      <h2 class="section-title">
+       Motivasi Hidup
+      </h2>
+     </div>
+     <p class="section-sub">
+      Apa yang mendorong saya terus berkembang.
+     </p>
+    </div>
+    <div class="card">
+     <p class="quote">
+      “Saya ingin menjadi seseorang yang mampu memberikan manfaat bagi orang lain melalui ilmu, kreativitas, dan teknologi.”
+     </p>
+     <p style="margin-top:12px">
+      Bagi saya, belajar pemrograman bukan hanya tentang menulis kode, tetapi juga memahami masalah dan membuat sesuatu yang dapat membantu kehidupan orang lain.
+     </p>
+    </div>
+   </section>
+   <section class="reveal" id="skills">
+    <div class="section-head">
+     <div>
+      <div class="eyebrow">
+       02 / TECH STACK
+      </div>
+      <h2 class="section-title">
+       Kemampuan Teknologi
+      </h2>
+     </div>
+     <p class="section-sub">
+      Teknologi yang sedang saya gunakan dan pelajari.
+     </p>
+    </div>
     <div class="skills">
-      <div class="skill"><b>HTML</b><small>PEMULA · SESUAIKAN</small></div><div class="skill"><b>CSS</b><small>PEMULA · SESUAIKAN</small></div><div class="skill"><b>JavaScript</b><small>PEMULA · SESUAIKAN</small></div>
-      <div class="skill"><b>Svelte</b><small>PEMULA · SESUAIKAN</small></div><div class="skill"><b>Flutter</b><small>PEMULA · SESUAIKAN</small></div><div class="skill"><b>Git</b><small>PEMULA · SESUAIKAN</small></div>
+     <div class="skill">
+      <b>
+       HTML
+      </b>
+      <small>
+       PEMULA · SESUAIKAN
+      </small>
+     </div>
+     <div class="skill">
+      <b>
+       CSS
+      </b>
+      <small>
+       PEMULA · SESUAIKAN
+      </small>
+     </div>
+     <div class="skill">
+      <b>
+       JavaScript
+      </b>
+      <small>
+       PEMULA · SESUAIKAN
+      </small>
+     </div>
+     <div class="skill">
+      <b>
+       Svelte
+      </b>
+      <small>
+       PEMULA · SESUAIKAN
+      </small>
+     </div>
+     <div class="skill">
+      <b>
+       Flutter
+      </b>
+      <small>
+       PEMULA · SESUAIKAN
+      </small>
+     </div>
+     <div class="skill">
+      <b>
+       Git
+      </b>
+      <small>
+       PEMULA · SESUAIKAN
+      </small>
+     </div>
     </div>
-    <p class="section-sub" style="margin-top:12px">Catatan: level Pemula adalah nilai awal sementara karena tingkat penguasaan belum diberikan. Ubah sesuai kemampuan yang benar-benar kamu miliki.</p>
-  </section>
-
-  <section id="projects" class="reveal">
-    <div class="section-head"><div><div class="eyebrow">03 / SELECTED WORK</div><h2 class="section-title">Proyek</h2></div><p class="section-sub">Pekerjaan yang dapat ditinjau.</p></div>
+    <p class="section-sub" style="margin-top:12px">
+     Catatan: level Pemula adalah nilai awal sementara karena tingkat penguasaan belum diberikan. Ubah sesuai kemampuan yang benar-benar kamu miliki.
+    </p>
+   </section>
+   <section class="reveal" id="projects">
+    <div class="section-head">
+     <div>
+      <div class="eyebrow">
+       03 / SELECTED WORK
+      </div>
+      <h2 class="section-title">
+       Proyek
+      </h2>
+     </div>
+     <p class="section-sub">
+      Pekerjaan yang dapat ditinjau.
+     </p>
+    </div>
     <div class="grid">
-      <article class="card project"><div class="tag">HTML · CSS · JAVASCRIPT</div><h3>My Profile — Personal Portfolio</h3><p>Website portofolio biodata pribadi untuk menampilkan identitas, motivasi, kemampuan teknologi, dan riwayat pendidikan. Dibuat sebagai luaran praktikum Pemrograman Berbasis Platform Pertemuan 1.</p><a href="https://github.com/mazjeff-dev" target="_blank" rel="noreferrer">Lihat profil GitHub ↗</a></article>
-      <article class="card project"><div class="tag">PROJECT ARCHIVE</div><h3>Proyek lainnya</h3><p>Tambahkan proyek kuliah atau pribadi lain setelah kamu memastikan nama proyek, deskripsi, peran, dan tautan repositorinya benar.</p><a href="https://github.com/mazjeff-dev?tab=repositories" target="_blank" rel="noreferrer">Jelajahi repositori ↗</a></article>
+     <article class="card project">
+      <div class="tag">
+       HTML · CSS · JAVASCRIPT
+      </div>
+      <h3>
+       My Profile — Personal Portfolio
+      </h3>
+      <p>
+       Website portofolio biodata pribadi untuk menampilkan identitas, motivasi, kemampuan teknologi, dan riwayat pendidikan. Dibuat sebagai luaran praktikum Pemrograman Berbasis Platform Pertemuan 1.
+      </p>
+      <a href="https://github.com/mazjeff-dev" rel="noreferrer" target="_blank">
+       Lihat profil GitHub ↗
+      </a>
+     </article>
+     <article class="card project">
+      <div class="tag">
+       PROJECT ARCHIVE
+      </div>
+      <h3>
+       Proyek lainnya
+      </h3>
+      <p>
+       Tambahkan proyek kuliah atau pribadi lain setelah kamu memastikan nama proyek, deskripsi, peran, dan tautan repositorinya benar.
+      </p>
+      <a href="https://github.com/mazjeff-dev?tab=repositories" rel="noreferrer" target="_blank">
+       Jelajahi repositori ↗
+      </a>
+     </article>
     </div>
-  </section>
-
-  <section id="commits" class="reveal">
-    <div class="section-head"><div><div class="eyebrow">04 / VERSION CONTROL</div><h2 class="section-title">Bukti Commit</h2></div><a class="section-sub" href="https://github.com/mazjeff-dev" target="_blank" rel="noreferrer">GitHub: @mazjeff-dev ↗</a></div>
-    <div class="terminal"><div><span class="green">$</span> git log --oneline -5</div><div class="dim"># Setelah melakukan commit, riwayat Git akan tampil di sini.</div><div class="dim"># Contoh pesan yang diminta modul:</div><div>docs(pertemuan-1): init My Profile</div><div>feat(pertemuan-1): biodata + foto</div><div>style(pertemuan-1): tema + polish</div><div class="dim"># Jalankan perintah asli di terminal untuk bukti yang valid.</div></div>
-    <p class="section-sub" style="margin-top:12px">Tautan commit repository: <a href="https://github.com/mazjeff-dev?tab=repositories" target="_blank" rel="noreferrer">buka daftar repositori</a>. Ganti tautan ini dengan halaman commits repositori My Profile setelah dibuat.</p>
-  </section>
-
-  <section id="education" class="reveal">
-    <div class="section-head"><div><div class="eyebrow">05 / EDUCATION</div><h2 class="section-title">Riwayat Pendidikan</h2></div></div>
-    <div class="table-wrap"><table class="edu"><thead><tr><th>PERIODE</th><th>INSTITUSI</th><th>PROGRAM</th><th>KETERANGAN</th></tr></thead><tbody><tr><td>2024–sekarang</td><td>Universitas Madura (UNIRA)</td><td>Teknik Informatika</td><td>Mahasiswa aktif</td></tr></tbody></table></div>
-  </section>
-
-  <section id="contact" class="reveal">
-    <div class="section-head"><div><div class="eyebrow">06 / PROFILE</div><h2 class="section-title">Identitas Pribadi</h2></div></div>
+   </section>
+   <section class="reveal" id="commits">
+    <div class="section-head">
+     <div>
+      <div class="eyebrow">
+       04 / VERSION CONTROL
+      </div>
+      <h2 class="section-title">
+       Bukti Commit
+      </h2>
+     </div>
+     <a class="section-sub" href="https://github.com/mazjeff-dev" rel="noreferrer" target="_blank">
+      GitHub: @mazjeff-dev ↗
+     </a>
+    </div>
+    <div class="terminal">
+     <div>
+      <span class="green">
+       $
+      </span>
+      git log --oneline -5
+     </div>
+     <div class="dim">
+      # Setelah melakukan commit, riwayat Git akan tampil di sini.
+     </div>
+     <div class="dim">
+      # Contoh pesan yang diminta modul:
+     </div>
+     <div>
+      docs(pertemuan-1): init My Profile
+     </div>
+     <div>
+      feat(pertemuan-1): biodata + foto
+     </div>
+     <div>
+      style(pertemuan-1): tema + polish
+     </div>
+     <div class="dim">
+      # Jalankan perintah asli di terminal untuk bukti yang valid.
+     </div>
+    </div>
+    <p class="section-sub" style="margin-top:12px">
+     Tautan commit repository:
+     <a href="https://github.com/mazjeff-dev/My-Profile/commits/main" rel="noreferrer" target="_blank">
+      lihat riwayat commit
+     </a>
+     . Ganti tautan ini dengan halaman commits repositori My Profile setelah dibuat.
+    </p>
+   </section>
+   <section class="reveal" id="education">
+    <div class="section-head">
+     <div>
+      <div class="eyebrow">
+       05 / EDUCATION
+      </div>
+      <h2 class="section-title">
+       Riwayat Pendidikan
+      </h2>
+     </div>
+    </div>
+    <div class="table-wrap">
+     <table class="edu">
+      <thead>
+       <tr>
+        <th>
+         PERIODE
+        </th>
+        <th>
+         INSTITUSI
+        </th>
+        <th>
+         PROGRAM
+        </th>
+        <th>
+         KETERANGAN
+        </th>
+       </tr>
+      </thead>
+      <tbody>
+       <tr>
+        <td>
+         2024–sekarang
+        </td>
+        <td>
+         Universitas Islam Madura (UNIRA)
+        </td>
+        <td>
+         Teknik Informatika
+        </td>
+        <td>
+         Mahasiswa aktif
+        </td>
+       </tr>
+      </tbody>
+     </table>
+    </div>
+   </section>
+   <section class="reveal" id="contact">
+    <div class="section-head">
+     <div>
+      <div class="eyebrow">
+       06 / PROFILE
+      </div>
+      <h2 class="section-title">
+       Identitas Pribadi
+      </h2>
+     </div>
+    </div>
     <div class="identity">
-      <div><small>NAMA LENGKAP</small><strong>Romeo Djefzy Romadhoni</strong></div><div><small>NAMA PANGGILAN</small><strong>Jefzy</strong></div>
-      <div><small>NIM</small><strong>2024520022</strong></div><div><small>PROGRAM STUDI</small><strong>Teknik Informatika</strong></div>
-      <div><small>ANGKATAN</small><strong>2024</strong></div><div><small>LOKASI</small><strong>Pamekasan, Jawa Timur, Indonesia</strong></div>
-      <div><small>GITHUB</small><strong><a href="https://github.com/mazjeff-dev" target="_blank" rel="noreferrer">@mazjeff-dev</a></strong></div><div><small>KAMPUS</small><strong>Universitas Madura (UNIRA)</strong></div>
+     <div>
+      <small>
+       NAMA LENGKAP
+      </small>
+      <strong>
+       Romeo Djefzy Romadhoni
+      </strong>
+     </div>
+     <div>
+      <small>
+       NAMA PANGGILAN
+      </small>
+      <strong>
+       Jefzy
+      </strong>
+     </div>
+     <div>
+      <small>
+       NIM
+      </small>
+      <strong>
+       2024520022
+      </strong>
+     </div>
+     <div>
+      <small>
+       PROGRAM STUDI
+      </small>
+      <strong>
+       Teknik Informatika
+      </strong>
+     </div>
+     <div>
+      <small>
+       ANGKATAN
+      </small>
+      <strong>
+       2024
+      </strong>
+     </div>
+     <div>
+      <small>
+       LOKASI
+      </small>
+      <strong>
+       Pamekasan, Jawa Timur, Indonesia
+      </strong>
+     </div>
+     <div>
+      <small>
+       GITHUB
+      </small>
+      <strong>
+       <a href="https://github.com/mazjeff-dev" rel="noreferrer" target="_blank">
+        @mazjeff-dev
+       </a>
+      </strong>
+     </div>
+     <div>
+      <small>
+       KAMPUS
+      </small>
+      <strong>
+       Universitas Islam Madura (UNIRA)
+      </strong>
+     </div>
     </div>
-  </section>
-  <section class="reveal"><div class="eyebrow">07 / DESIGN SYSTEM</div><h2 class="section-title">Tema Tech Stack</h2><div class="theme-note">Saya memilih tema Tech Stack karena ingin menampilkan ketertarikan pada dunia pemrograman melalui nuansa terminal, latar gelap, aksen neon, lencana teknologi, dan tampilan seperti dashboard developer. Warna dan elemen visual dibuat konsisten agar informasi mudah dibaca.</div></section>
-</main>
-<footer><div class="wrap foot"><span>Dibuat oleh romeo djefzy romadhoni — Pertemuan 1 Pemrograman Platform</span><span><a href="https://github.com/mazjeff-dev" target="_blank" rel="noreferrer">GitHub</a> · <a href="#home">Kembali ke atas ↑</a></span></div></footer>
-<script>
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); } });
-  }, {threshold: 0.12});
-  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-</script>
+   </section>
+   <section class="reveal">
+    <div class="eyebrow">
+     07 / DESIGN SYSTEM
+    </div>
+    <h2 class="section-title">
+     Tema Tech Stack
+    </h2>
+    <div class="theme-note">
+     Saya memilih tema Tech Stack karena ingin menampilkan ketertarikan pada dunia pemrograman melalui nuansa terminal, latar gelap, aksen neon, lencana teknologi, dan tampilan seperti dashboard developer. Warna dan elemen visual dibuat konsisten agar informasi mudah dibaca.
+    </div>
+   </section>
+  </main>
+  <footer>
+   <div class="wrap foot">
+    <span>
+     Dibuat oleh romeo djefzy romadhoni — Pertemuan 1 Pemrograman Platform
+    </span>
+    <span>
+     <a href="https://github.com/mazjeff-dev" rel="noreferrer" target="_blank">
+      GitHub
+     </a>
+     ·
+     <a href="#home">
+      Kembali ke atas ↑
+     </a>
+    </span>
+   </div>
+  </footer>
+
+  <style>
+@import url("https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap");
+:root {
+  color-scheme: dark;
+  --bg: #080d18;
+  --panel: #101a2b;
+  --panel2: #0c1422;
+  --line: #23334a;
+  --text: #e8f0fb;
+  --muted: #9aabc2;
+  --neon: #70f0bd;
+  --cyan: #63d9f5;
+  --purple: #a78bfa;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background: radial-gradient(ellipse at 15% 0%,#123044 0,transparent 35%),radial-gradient(ellipse at 90% 12%,#24204a 0,transparent 28%),var(--bg);
+  color: var(--text);
+  font-family: Manrope,system-ui,sans-serif;
+  line-height: 1.65;
+}
+a {
+  color: var(--neon);
+  text-decoration: none;
+}
+a:hover {
+  color: #fff;
+}
+.wrap {
+  width: min(1120px,calc(100% - 36px));
+  margin: auto;
+}
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #080d18d9;
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid #ffffff12;
+}
+nav {
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.brand {
+  font: 500 14px "DM Mono",monospace;
+  color: var(--neon);
+}
+.navlinks {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--muted);
+}
+.hero {
+  padding: 86px 0 62px;
+  display: grid;
+  grid-template-columns: 1.5fr .8fr;
+  align-items: center;
+  gap: 48px;
+}
+.eyebrow,.mono {
+  font-family: "DM Mono",monospace;
+  color: var(--neon);
+  font-size: 12px;
+  letter-spacing: .08em;
+}
+h1 {
+  font-size: clamp(40px,7vw,76px);
+  line-height: 1.04;
+  letter-spacing: -.06em;
+  margin: 16px 0;
+}
+h1 span {
+  color: var(--neon);
+}
+.lead {
+  color: var(--muted);
+  max-width: 640px;
+  font-size: 16px;
+}
+.actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 28px;
+}
+.btn {
+  display: inline-flex;
+  padding: 11px 17px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  font-weight: 700;
+  font-size: 13px;
+  transition: .2s;
+}
+.btn.primary {
+  background: var(--neon);
+  color: #07130f;
+  border-color: var(--neon);
+}
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px #70f0bd22;
+}
+.profile-card,.card {
+  background: linear-gradient(145deg,#142238ee,#0c1422ee);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  box-shadow: 0 20px 70px #0003;
+}
+.profile-card {
+  padding: 28px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.profile-card:before {
+  content: "";
+  position: absolute;
+  inset: -90px auto auto -50px;
+  width: 220px;
+  height: 220px;
+  background: #70f0bd17;
+  filter: blur(35px);
+  border-radius: 50%;
+}
+.avatar {
+  width: 132px;
+  height: 132px;
+  margin: 0 auto 18px;
+  border: 3px solid var(--neon);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg,#173e48,#25204a);
+  font-size: 42px;
+  font-weight: 800;
+  color: var(--neon);
+  box-shadow: 0 0 35px #70f0bd25;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.avatar img {
+  position: absolute;
+  inset: 3px;
+  width: calc(100% - 6px);
+  height: calc(100% - 6px);
+  display: block;
+  object-fit: cover;
+  object-position: center 30%;
+  border-radius: 50%;
+}
+.profile-card h2 {
+  font-size: 20px;
+  margin: 0;
+}
+.profile-card p {
+  margin: 5px 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+.status {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 6px 10px;
+  border-radius: 30px;
+  background: #70f0bd13;
+  color: var(--neon);
+  font: 11px "DM Mono",monospace;
+}
+section {
+  padding: 38px 0;
+}
+.section-head {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+h2.section-title {
+  font-size: 26px;
+  letter-spacing: -.04em;
+  margin: 4px 0;
+}
+.section-sub {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 0;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 16px;
+}
+.card {
+  padding: 23px;
+}
+.card h3 {
+  margin: 0 0 10px;
+  font-size: 16px;
+}
+.card p {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 0;
+}
+.quote {
+  font-size: 20px !important;
+  line-height: 1.55;
+  color: var(--text) !important;
+}
+.skills {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 12px;
+}
+.skill {
+  padding: 15px;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: #0c1422;
+}
+.skill b {
+  display: block;
+  font-size: 14px;
+}
+.skill small {
+  font: 11px "DM Mono",monospace;
+  color: var(--neon);
+}
+.project {
+  display: flex;
+  flex-direction: column;
+  min-height: 190px;
+}
+.project .tag {
+  font: 11px "DM Mono",monospace;
+  color: var(--cyan);
+  margin-bottom: 12px;
+}
+.project p {
+  margin-bottom: 18px;
+}
+.project a {
+  margin-top: auto;
+  font-size: 13px;
+}
+.table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+.edu {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 500px;
+}
+.edu th,.edu td {
+  text-align: left;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+}
+.edu th {
+  font: 11px "DM Mono",monospace;
+  color: var(--neon);
+  background: #101a2b;
+}
+.edu td {
+  color: var(--muted);
+}
+.edu tr:last-child td {
+  border: 0;
+}
+.identity {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 12px;
+}
+.identity div {
+  padding: 13px 15px;
+  border-radius: 12px;
+  background: #0c1422;
+  border: 1px solid var(--line);
+}
+.identity small {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+}
+.identity strong {
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.terminal {
+  background: #060b12;
+  border: 1px solid #26384e;
+  border-radius: 14px;
+  padding: 18px;
+  font: 12px/2 "DM Mono",monospace;
+  color: #b8c9dc;
+  overflow-x: auto;
+}
+.terminal .green {
+  color: var(--neon);
+}
+.terminal .dim {
+  color: #71839a;
+}
+.theme-note {
+  border-left: 3px solid var(--neon);
+  padding: 12px 16px;
+  background: #70f0bd0b;
+  color: var(--muted);
+  font-size: 13px;
+  border-radius: 0 10px 10px 0;
+}
+footer {
+  border-top: 1px solid var(--line);
+  padding: 26px 0 38px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity .6s ease,transform .6s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+@media (max-width:760px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding-top: 58px;
+    gap: 28px;
+  }
+  .profile-card {
+    max-width: 420px;
+  }
+  .navlinks {
+    gap: 10px;
+  }
+  .navlinks a:nth-child(n/**/+4) {
+    display: none;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .skills {
+    grid-template-columns: repeat(2,1fr);
+  }
+  .section-head {
+    align-items: start;
+    flex-direction: column;
+  }
+}
+@media (max-width:420px) {
+  .wrap {
+    width: min(100% - 26px,1120px);
+  }
+  .skills,.identity {
+    grid-template-columns: 1fr;
+  }
+  .hero {
+    padding-top: 44px;
+  }
+  h1 {
+    font-size: 43px;
+  }
+}
+@media (prefers-reduced-motion:reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+  </style>
+
+  <script>
+const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.12 }
+  );
+
+  document.querySelectorAll(".reveal").forEach((element) => {
+    observer.observe(element);
+  });
+  </script>
 </body>
 </html>
+
